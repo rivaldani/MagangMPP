@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DJP - MPP Kampar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fc;
+      color: #333;
+    }
+
+    .navbar {
+      background-color: #003366;
+      padding: 16px;
+      text-align: center;
+      animation: slideDown 0.8s ease-out;
+    }
+
+    @keyframes slideDown {
+      from {
+        transform: translateY(-100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    .navbar a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+    }
+
+    section h2 {
+      color: #003366;
+      margin-top: 0;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      .navbar a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.html">Beranda</a>
+    <a href="instansi.html">Instansi</a>
+    <a href="formulir.html">Formulir</a>
+    <a href="kontak.html">Kontak</a>
+  </div>
+
+  <!-- Header -->
+  <header data-aos="zoom-in">
+    <h1>Direktorat Jenderal Pajak</h1>
+    <p>Layanan Perpajakan di MPP Kabupaten Kampar</p>
+  </header>
+
+  <!-- Konten -->
+  <div class="container">
+
+    <section data-aos="fade-up">
+      <h2>Jenis Layanan DJP</h2>
+      <ul>
+        <li>Pendaftaran NPWP</li>
+        <li>Perubahan Data NPWP</li>
+        <li>Pencabutan NPWP</li>
+        <li>Penyampaian SPT Tahunan</li>
+        <li>Konsultasi Perpajakan</li>
+      </ul>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="100">
+      <h2>Persyaratan Dokumen</h2>
+      <h4>1. Pendaftaran NPWP</h4>
+      <ul>
+        <li>KTP elektronik</li>
+        <li>Kartu Keluarga</li>
+        <li>Surat Keterangan Usaha (untuk Wajib Pajak Usaha)</li>
+      </ul>
+
+      <h4>2. Perubahan Data NPWP</h4>
+      <ul>
+        <li>NPWP Lama</li>
+        <li>KTP elektronik</li>
+        <li>Dokumen pendukung perubahan data</li>
+      </ul>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="200">
+      <h2>Alur Layanan DJP</h2>
+      <ol>
+        <li>Ambil nomor antrean di MPP</li>
+        <li>Isi formulir layanan sesuai kebutuhan</li>
+        <li>Verifikasi dokumen oleh petugas DJP</li>
+        <li>Proses administrasi oleh petugas</li>
+        <li>Penerbitan dokumen atau penyelesaian layanan</li>
+      </ol>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="300">
+      <h2>Jam Layanan</h2>
+      <p>
+        Senin - Kamis: 08.00 – 15.00 WIB<br>
+        Jumat: 08.00 – 11.30 WIB<br>
+        <strong>Istirahat:</strong> 12.00 – 13.00 WIB
+      </p>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="400">
+      <h2>Biaya Layanan</h2>
+      <p>
+        Seluruh layanan perpajakan di MPP Kabupaten Kampar **tidak dikenakan biaya**.
+      </p>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="500">
+      <h2>Kontak & Informasi</h2>
+      <p>
+        Direktorat Jenderal Pajak - Layanan MPP Kampar<br>
+        Alamat: MPP Kabupaten Kampar, Jl. Tuanku Tambusai No.88, Bangkinang<br>
+        Telepon: (0762) 123456<br>
+        Website Resmi: <a href="https://www.pajak.go.id" target="_blank">pajak.go.id</a>
+      </p>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Mal Pelayanan Publik Kabupaten Kampar
+  </footer>
+
+  <!-- Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      duration: 1000,
+      easing: 'ease-in-out'
+    });
+  </script>
+
+</body>
+</html>

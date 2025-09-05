@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bapenda - MPP Kampar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f5f8fc;
+      color: #333;
+    }
+
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeDown 1s ease-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 0.8s ease-out forwards;
+    }
+
+    section:nth-child(1) { animation-delay: 0.2s; }
+    section:nth-child(2) { animation-delay: 0.4s; }
+    section:nth-child(3) { animation-delay: 0.6s; }
+    section:nth-child(4) { animation-delay: 0.8s; }
+
+    section h2 {
+      color: #003366;
+      margin-top: 0;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .info {
+      background: #eaf1fa;
+      padding: 15px 20px;
+      border-left: 5px solid #00509e;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: #003366;
+      color: white;
+      animation: fadeUp 1s ease-out;
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeDown {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Badan Pendapatan Daerah Kabupaten Kampar</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Layanan yang Tersedia</h2>
+      <ul>
+        <li>Pembayaran Pajak Bumi dan Bangunan (PBB)</li>
+        <li>Pembayaran Pajak Kendaraan Bermotor (PKB)</li>
+        <li>Konsultasi dan Klarifikasi Pajak Daerah</li>
+        <li>Penerbitan Surat Keterangan Fiskal Daerah</li>
+        <li>Pendaftaran Wajib Pajak Daerah</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Persyaratan Umum</h2>
+      <ul>
+        <li>Fotokopi KTP Pemilik</li>
+        <li>Bukti kepemilikan atau dokumen pajak sebelumnya</li>
+        <li>Bukti pembayaran terakhir (jika ada)</li>
+        <li>Formulir permohonan yang telah diisi</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Alur Layanan Pembayaran PBB</h2>
+      <ol>
+        <li>Ambil nomor antrian di loket Bapenda</li>
+        <li>Serahkan dokumen persyaratan kepada petugas</li>
+        <li>Verifikasi data dan perhitungan pajak</li>
+        <li>Lakukan pembayaran di loket kasir</li>
+        <li>Terima bukti pembayaran resmi</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Informasi Tambahan</h2>
+      <div class="info">
+        <strong>Jam Operasional:</strong><br>
+        Senin - Jumat, pukul 08.00 - 16.00 WIB (istirahat 12.00 - 13.00)<br>
+        <br>
+        <strong>Loket Bapenda:</strong> Gedung MPP Lantai 1
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Mal Pelayanan Publik Kabupaten Kampar
+  </footer>
+
+</body>
+</html>

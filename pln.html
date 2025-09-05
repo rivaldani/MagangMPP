@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PLN - MPP Kampar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    .navbar {
+        background-color: #003366;
+        padding: 16px;
+        text-align: center;
+      }
+  
+      .navbar a {
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: 500;
+      }
+  
+      .navbar a:hover {
+        text-decoration: underline;
+      }
+    header {
+      background-color: #003366; /* Biru tua hanya di header */
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      animation: fadeDown 1s ease-out;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    section {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 30px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 0.8s ease-out forwards;
+    }
+    section:nth-child(1) { animation-delay: 0.2s; }
+    section:nth-child(2) { animation-delay: 0.4s; }
+    section:nth-child(3) { animation-delay: 0.6s; }
+    section:nth-child(4) { animation-delay: 0.8s; }
+    section h2 {
+      color: #003366;
+      margin-top: 0;
+    }
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .info {
+      background: #e0f2f9;
+      padding: 15px 20px;
+      border-left: 5px solid #0099cc;
+      margin-top: 20px;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: #003366;
+      color: white;
+      animation: fadeUp 1s ease-out;
+    }
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeDown {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 1.5rem;
+        }
+        .navbar a {
+          display: block;
+          margin: 8px 0;
+        }
+    }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.php">Beranda</a>
+    <a href="instansi.html">Instansi</a>
+    <a href="formulir.html">Formulir</a>
+    <a href="kontak.html">Kontak</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1><span class="highlight">PLN</span> - MPP Kampar</h1>
+    <p>Layanan Listrik dan Kelistrikan di Mal Pelayanan Publik Kabupaten Kampar</p>
+  </header>
+
+  <!-- Konten -->
+  <div class="container">
+
+    <section data-aos="fade-up">
+      <h2>Layanan PLN</h2>
+      <ul>
+        <li>Pendaftaran Sambungan Baru</li>
+        <li>Perubahan Daya Listrik</li>
+        <li>Pemasangan Meteran Baru</li>
+        <li>Perbaikan atau Penggantian Meter Rusak</li>
+        <li>Pembayaran Tagihan Listrik</li>
+        <li>Layanan Pengaduan Gangguan Listrik</li>
+      </ul>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="100">
+      <h2>Persyaratan Umum</h2>
+      <ul>
+        <li>Fotokopi KTP Pemohon</li>
+        <li>Fotokopi KK</li>
+        <li>Bukti Kepemilikan atau Sewa Tempat</li>
+        <li>Formulir Permohonan</li>
+        <li>Nomor ID Pelanggan (jika sudah terdaftar)</li>
+      </ul>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="200">
+      <h2>Alur Pelayanan</h2>
+      <ol>
+        <li>Ambil nomor antrean layanan PLN</li>
+        <li>Isi formulir permohonan di loket</li>
+        <li>Serahkan berkas kepada petugas verifikasi</li>
+        <li>Jika lengkap, dilakukan proses pemasangan/perubahan daya</li>
+        <li>Pembayaran dilakukan sesuai ketentuan</li>
+      </ol>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="300">
+      <h2>Jam Layanan</h2>
+      <p>
+        Senin – Kamis: 08.00 – 15.00 WIB<br>
+        Jumat: 08.00 – 11.30 WIB<br>
+        <strong>Istirahat:</strong> 12.00 – 13.00 WIB
+      </p>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="400">
+      <h2>Estimasi Biaya</h2>
+      <p>
+        Biaya layanan mengikuti ketentuan resmi PLN. Informasi lengkap dapat diperoleh di loket atau situs resmi PLN.
+      </p>
+    </section>
+
+    <section data-aos="fade-up" data-aos-delay="500">
+      <h2>Kontak Layanan</h2>
+      <p>
+        PLN Kabupaten Kampar<br>
+        Alamat: MPP Kampar, Jl. Tuanku Tambusai No.88, Bangkinang<br>
+        WhatsApp: <a href="https://wa.me/6281234567891" target="_blank">0812-3456-7891</a><br>
+        Website: <a href="https://www.pln.co.id" target="_blank">pln.co.id</a>
+      </p>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Mal Pelayanan Publik Kabupaten Kampar
+  </footer>
+
+  <!-- Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+
+</body>
+</html>

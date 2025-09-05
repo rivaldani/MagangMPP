@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kontak - MPP Kampar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #f5f8fc;
+      color: #333;
+    }
+
+    .navbar {
+      background-color: #003366;
+      padding: 16px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      text-decoration: underline;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #003366;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    .info {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-bottom: 40px;
+    }
+
+    .info p {
+      margin: 10px 0;
+      line-height: 1.6;
+    }
+
+    .form {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .form input,
+    .form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+
+    .form button {
+      background-color: #004c99;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .form button:hover {
+      background-color: #0066cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #003366;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .navbar a {
+        display: block;
+        margin: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.php">Beranda</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="instansi.html">Instansi</a>
+    <a href="formulir.html">Formulir</a>
+    <a href="alur.html">Alur</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="kontak.html" class="active">Kontak</a>
+  </div>
+
+  <!-- Judul -->
+  <h1>Hubungi Kami</h1>
+
+  <div class="container">
+
+    <!-- Info Kontak -->
+    <div class="info">
+      <p><strong>📍 Alamat:</strong> Jl. Prof. M. Yamin, SH No.16, Bangkinang, Kabupaten Kampar, Riau</p>
+      <p><strong>📞 Telepon:</strong> <a href="tel:082169909991">0821-6990-9991</a></p>
+      <p><strong>✉️ Email:</strong> <a href="mailto:mpp@kamparkab.go.id">mpp@kamparkab.go.id</a></p>
+      <p><strong>🕒 Jam Layanan:</strong> Senin – Jumat, 08.00 – 16.00 WIB</p>
+    </div>
+
+    <!-- Form Kontak -->
+    <div class="form">
+      <h3>Kirim Pesan</h3>
+      <form action="#" method="post">
+        <input type="text" name="nama" placeholder="Nama Anda" required>
+        <input type="email" name="email" placeholder="Alamat Email" required>
+        <textarea name="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Mal Pelayanan Publik Kabupaten Kampar
+  </footer>
+
+</body>
+</html>

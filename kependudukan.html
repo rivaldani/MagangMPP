@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Layanan Kependudukan - MPP Kampar</title>
+
+  <!-- Fonts & AOS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #f5f8fc;
+      color: #333;
+    }
+
+    .navbar {
+      background: #003366;
+      padding: 16px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      color: #003366;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+      margin-top: 30px;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: #004c99;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      line-height: 1.8;
+    }
+
+    .steps {
+      list-style: decimal;
+      padding-left: 25px;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      .navbar a {
+        display: block;
+        margin: 8px 0;
+      }
+
+      .container {
+        margin: 30px auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.php">Beranda</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="instansi.html">Instansi</a>
+    <a href="kependudukan.html" class="active">Kependudukan</a>
+    <a href="kesehatan.html">Kesehatan</a>
+  </div>
+
+  <!-- Konten -->
+  <div class="container" data-aos="fade-up">
+    <h1>Layanan Kependudukan di MPP Kampar</h1>
+
+    <div class="card" data-aos="fade-right">
+      <h3>🧾 Jenis Layanan:</h3>
+      <ul>
+        <li>Perekaman & Pencetakan KTP-el</li>
+        <li>Penerbitan Kartu Keluarga (KK) Baru & Perubahan</li>
+        <li>Penerbitan Akta Kelahiran / Akta Kematian</li>
+        <li>Pengurusan Surat Pindah Datang / Keluar</li>
+        <li>KIA (Kartu Identitas Anak)</li>
+      </ul>
+    </div>
+
+    <div class="card" data-aos="fade-left">
+      <h3>📄 Persyaratan Umum:</h3>
+      <ul>
+        <li>Fotokopi dan asli KTP & KK</li>
+        <li>Surat pengantar RT/RW dan kelurahan</li>
+        <li>Surat keterangan kelahiran dari rumah sakit (untuk akta lahir)</li>
+        <li>Fotokopi buku nikah (untuk KK baru)</li>
+        <li>Pas foto (jika diperlukan)</li>
+      </ul>
+    </div>
+
+    <div class="card" data-aos="fade-right">
+      <h3>📌 Tata Cara Pelayanan:</h3>
+      <ol class="steps">
+        <li>Ambil nomor antrian di meja pelayanan Disdukcapil</li>
+        <li>Lengkapi formulir dan serahkan dokumen ke loket</li>
+        <li>Petugas akan memverifikasi dan melakukan input data</li>
+        <li>Dokumen dicetak dan diserahkan langsung jika selesai</li>
+        <li>Jika butuh proses lebih lanjut, diberikan tanda terima</li>
+      </ol>
+    </div>
+
+    <div class="card" data-aos="fade-left">
+      <h3>ℹ️ Catatan Tambahan:</h3>
+      <ul>
+        <li>Layanan dilakukan tanpa biaya (GRATIS)</li>
+        <li>Pastikan dokumen asli dibawa untuk verifikasi</li>
+        <li>Pelayanan sesuai jam kerja MPP: Senin–Jumat, pukul 08.00–16.00 WIB</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Mal Pelayanan Publik Kabupaten Kampar
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+
+</body>
+</html>
